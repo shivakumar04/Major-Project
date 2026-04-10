@@ -1,0 +1,12 @@
+flask
+flask-cors
+torch
+torchvision
+transformers
+joblib
+scikit-learn
+pillow
+numpy
+playwright
+tldextract
+xgboost
